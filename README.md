@@ -2,11 +2,15 @@
 
 Minecraft-Launcher mit Emotes, Replays, Kosmetik und mehr.
 
-## [>> Nexor.exe herunterladen <<](https://github.com/DLGaming-real/nexor-client/releases/latest/download/Nexor.exe)
+## [>> Nexor herunterladen <<](https://github.com/DLGaming-real/nexor-client/releases/latest/download/Nexor-Download.exe)
 
-Kein Installieren nötig: herunterladen und starten.
+**Schritt 1:** Oben auf den Link klicken, **Nexor-Download.exe** wird geladen.
 
-Windows zeigt beim ersten Start evtl. "Der Computer wurde durch Windows geschützt". Dann auf **Weitere Informationen** und **Trotzdem ausführen** klicken (die Datei ist nicht signiert).
+**Schritt 2:** Starten. Der Downloader holt Nexor, prüft die Datei und legt **Nexor.exe** in deinen Downloads-Ordner.
+
+**Schritt 3:** Auf **Nexor starten** klicken. Kein Installieren nötig.
+
+Windows zeigt beim ersten Start evtl. "Der Computer wurde durch Windows geschützt". Dann auf **Weitere Informationen** und **Trotzdem ausführen** klicken (die Dateien sind nicht signiert).
 
 Danach mit dem Microsoft-/Minecraft-Konto anmelden, Version wählen und spielen.
 
